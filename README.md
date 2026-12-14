@@ -13,4 +13,4 @@
 
 ![Connect](./assets/connect.svg)
 
-**Find me here:** [LinkedIn](https://www.linkedin.com/in/kunal-deshmukh) | [Devpost](https://devpost.com/mern2026book) | [GitHub](https://github.com/Kunal77744) | [Email](mailto:deshmukhkunal813@gmail.com)
+**Find me here:**  | [Devpost](https://devpost.com/mern2026book) | [GitHub](https://github.com/Kunal77744) | [Email](mailto:deshmukhkunal813@gmail.com)
